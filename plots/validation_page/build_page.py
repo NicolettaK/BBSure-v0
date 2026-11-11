@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bbsure.models import MOMENT_CROSS, MOMENT_GROUPS, amp_name, model_from_label
 
-TERM = {'00': 'A', '10': r'\beta', '20': r'\beta^2', '01': 'T'}
+TERM = {'00': 'A', '10': r'\beta', '20': r'\beta^2', '30': r'\beta^3', '01': 'T'}
 
 def spec_tex(pref, spec):
     a, b = spec[1:3], spec[4:6]

@@ -48,7 +48,7 @@ Flowchart
  come back as candidates in Res_r0 (restore-<group> only with moments:
  res_r0_restore: true).
  3. Res_r0: like Res_wr but on the residuals of M_0,0 (r = 0), candidates
-    the res_r0 groups (d, s, dT, d2, s2, ds1, ds2). None detected -> 3 sigma
+    the res_r0 groups (d, s, dT, d2, s2, ds1, ds2, d3). None detected -> 3 sigma
     test. Each round (M_1 = M_0,r at the first one):
       a) every detected family added to M_1 with r = 0 and its new spectra
          pruned with r = 0 by the screening (ML + emcee; the spectra
@@ -139,7 +139,7 @@ class DecisionTree:
         mc = tc['moments']
         self.res_wr = mc.get('res_wr', ['d', 's'])
         self.res_r0 = mc.get('res_r0', ['d', 's', 'dT', 'd2', 's2', 'ds1',
-                                        'ds2'])
+                                        'ds2', 'd3'])
         self.extra_requires = mc.get('requires', {})
         # restore-<group> in Res_r0: off by default. The pruned spectra have
         # already been judged with r free; with r = 0 they look detected but

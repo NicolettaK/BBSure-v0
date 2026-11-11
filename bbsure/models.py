@@ -9,6 +9,8 @@ Moment groups (MOMENT_GROUPS)
     dT   1st order in p = 1/T_d: w00 x w01, w01 x w01         (T_d free)
          (+ w10 x w01 if d is there too)
     d2   2nd order in beta_d: w00 x w20, w10 x w20, w20 x w20 (only with d)
+    d3   3rd order in beta_d: w00 x w30, w10 x w30, w20 x w30, w30 x w30
+                                                          (only with d2)
     s2   2nd order in beta_s: same                            (only with s)
     ds1  dust-synch cross: A_d x w1^beta_s, w1^beta_d x A_s
                                                     (beta_d and beta_s free)
@@ -33,6 +35,9 @@ MOMENT_GROUPS = {
     'd2': dict(comp='component_1', pref='d',
                spectra=['w00w20', 'w10w20', 'w20w20'], free=['beta_d'],
                requires='d'),
+    'd3': dict(comp='component_1', pref='d',
+               spectra=['w00w30', 'w10w30', 'w20w30', 'w30w30'],
+               free=['beta_d'], requires='d2'),
     's2': dict(comp='component_2', pref='s',
                spectra=['w00w20', 'w10w20', 'w20w20'], free=['beta_s'],
                requires='s'),

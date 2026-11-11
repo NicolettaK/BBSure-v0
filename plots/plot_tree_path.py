@@ -46,7 +46,7 @@ WIDTH = 36.         # box width (data units)
 
 
 # order (beta, T) of a moment map -> name, for the component of the prefix
-TERM = {'00': 'A', '10': r'\beta', '20': r'\beta^2', '01': 'T'}
+TERM = {'00': 'A', '10': r'\beta', '20': r'\beta^2', '30': r'\beta^3', '01': 'T'}
 
 # plain text of the logs -> mathtext (applied outside $...$ only)
 TEX = [(r'M_(\d),(r|0)', r'$M_{\1,\2}$'), (r'M\*', r'$M^*$'),

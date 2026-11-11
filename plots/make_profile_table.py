@@ -57,6 +57,10 @@ SPEC = {'w00w10': r'\omega_0^{X}\!\times\omega_1^{\beta_X}',
         'w00w20': r'\omega_0^{X}\!\times\omega_2^{\beta_X}',
         'w10w20': r'\omega_1^{\beta_X}\!\times\omega_2^{\beta_X}',
         'w20w20': r'\omega_2^{\beta_X}\!\times\omega_2^{\beta_X}',
+        'w00w30': r'\omega_0^{X}\!\times\omega_3^{\beta_X}',
+        'w10w30': r'\omega_1^{\beta_X}\!\times\omega_3^{\beta_X}',
+        'w20w30': r'\omega_2^{\beta_X}\!\times\omega_3^{\beta_X}',
+        'w30w30': r'\omega_3^{\beta_X}\!\times\omega_3^{\beta_X}',
         'w10w00': r'\omega_1^{\beta_d}\!\times\omega_0^{s}'}
 
 
