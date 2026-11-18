@@ -4,7 +4,7 @@ Adds the expected lensing BB spectrum (A_lens = 1, r = 0: the BB column of
 camb_lens_nobb.dat, the lensing template of the model) to every BB
 cross-spectrum of a data file, binned with its bandpower windows (which take
 C_ell to the binned D_ell of the data). With maps made with --no-cmb
---no-noise this gives an Asimov data set: foregrounds + mean lensing, no
+--no-noise this gives a noiseless data set: foregrounds + mean lensing, no
 CMB or noise realization (no noise bias in the cross-split spectra).
 
   python scripts/add_lensing.py <cells_coadded.fits>     (overwritten)

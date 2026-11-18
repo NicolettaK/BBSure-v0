@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
 Replaces the noise spectra of a data set with the mean of the noise spectra
-of other sets (same binning and tracers), e.g. for the Asimov
+of other sets (same binning and tracers), e.g. for the noiseless
 foreground-only data (maps without noise: their own noise estimate is ~0,
 which breaks the H&L likelihood, whose offset is the noise). The covariance
 of the target file is kept.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_fgonly.sh — decision tree and profile scheme on an Asimov data set of
+# run_fgonly.sh — decision tree and profile scheme on a noiseless data set of
 # one sky: PySM foregrounds alone (no CMB, no noise realization) + the mean
 # lensing spectrum (A_lens = 1), with the covariance, the noise spectra and
 # the H&L fiducial of a validation run. Shows which model the tree picks and
@@ -13,7 +13,7 @@
 # Variants (environment):
 #   FG_TEMPLATE  tree config template in configs/ (default
 #                tree_config_template.yml)
-#   FG_R         r of the Asimov data (default 0: + r x tensor spectrum)
+#   FG_R         r of the noiseless data (default 0: + r x tensor spectrum)
 #   FG_PHASE0    1: frequency-split check after the analysis, second
 #                analysis from its model if it finds more (run_tree.py
 #                --phase0; second analysis in <run>/tree_p0)

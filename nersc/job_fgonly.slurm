@@ -1,5 +1,5 @@
 #!/bin/bash
-# job_fgonly.slurm — Asimov foreground-only trees (nersc/run_fgonly.sh) of
+# job_fgonly.slurm — noiseless foreground-only trees (nersc/run_fgonly.sh) of
 # the 9 skies (d9, d10, d12 x s4, s5, s7; d9s4 is the control), all in parallel on one Perlmutter CPU node
 # (debug queue: 30 minutes).
 #
