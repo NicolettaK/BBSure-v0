@@ -194,6 +194,8 @@ textarea.note { width: 100%; max-width: 90ch; min-height: 4.5em; font: inherit; 
     <div class="figs">
       <figure><img data-lb src="figures/rtrue_vs_rest.png" alt="estimated r against true r">
       <figcaption>Estimated r (median ± σ) against the true r; left: Bayesian tree, right: profile scheme; top: d9s4, bottom: random skies. Blue: detection, orange: upper limit. Dashed: weighted linear fit r<sub>est</sub> = a + b r<sub>true</sub>.</figcaption></figure>
+      <figure><img data-lb src="figures/pull_vs_rtrue_rand.png" alt="pull against the true r, random skies">
+      <figcaption>Pull = (r − r<sub>true</sub>)/σ against the true r, random skies; left: profile scheme, right: Bayesian tree. Blue circles: detections; orange triangles: upper limits.</figcaption></figure>
       <div class="figs">
         <figure><img data-lb src="figures/bias_d9s4.png" alt="pull histograms, d9s4">
         <figcaption>Pull histograms, d9s4: all sets, upper limits, detections. Filled: profile scheme; black outline: tree; solid curve: N(0,1).</figcaption></figure>
@@ -237,6 +239,13 @@ textarea.note { width: 100%; max-width: 90ch; min-height: 4.5em; font: inherit; 
 
   <p class="note">The PTE flag here is set at 0.01. At 0.05 it fires in about a fifth of the sets, also in d9s4 where M<sub>none</sub> is the true model (PTE &lt; 0.05 in about 20%, expected 5%): the χ² is systematically high, a normalisation (covariance) issue rather than a sign of bad foreground modelling. At 0.01 it fires in 4% of the d9s4 and 7% of the rand sets.</p>
 
+<!--TRUTH-->
+  <section>
+    <h2>r = 0 flag and true r</h2>
+    <figure><img data-lb src="figures/r0flag_vs_rest_truth.png" alt="r = 0 flag plot with the true r">
+    <figcaption>Sets in increasing estimated r: best fit r* of the model chosen by the profile scheme and its 68% interval, set number above; colour: r=0 flag (blue: a model with r = 0 preferred, by a lot or a little; pink: not preferred, by a little or a lot); circle: r detection, triangle: upper limit (profile scheme). Black star: true r; sky under each set. The flag is the highest grade among M<sub>0,0</sub> (final model with r = 0) and the M<sub>1,0</sub> of Res<sub>r0</sub>, each against M<sub>0,r</sub>; vertical band: sets where an M<sub>1,0</sub> gives the flag, in the colour of the grade of M<sub>0,0</sub> alone.</figcaption></figure>
+  </section>
+<!--/TRUTH-->
   <section>
     <h2>All sets</h2>
     <div class="controls">

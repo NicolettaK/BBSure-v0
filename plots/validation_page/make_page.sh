@@ -59,6 +59,11 @@ python "$P" "$ROOT/profile_as_tree.csv" --kind rand --label "profile scheme" --o
 fi
 cp "$TMP"/r_sets_*.png "$OUT/figures/"
 fi
+if [[ -f "$ROOT/results_unblinded.csv" ]]; then
+    # r = 0 flag plot with the true r (random skies)
+    python "$HERE/plot_r0flag.py" "$ROOT" "$OUT/figures/r0flag_vs_rest_truth.png" --m10-bands > /dev/null
+    python "$HERE/plot_pull_rtrue.py" "$ROOT/final_table.csv" "$OUT/figures/pull_vs_rtrue_rand.png" --kind rand > /dev/null
+fi
 if [[ -f "$ROOT/review.csv" ]]; then
     # review of the sets fixed in the page (exported from the page): the
     # plots of r with its bands (random skies)

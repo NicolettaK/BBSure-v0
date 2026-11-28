@@ -6,6 +6,8 @@
 #        --out <dir> (--cov-cells <list> | --cov-maps <list>) \
 #        [--mask <apodized mask>] [--config <spectra config>]
 #
+#   --maps       maps of the data set; optional with --cov-maps (covariance
+#                only: the first sim of the list stands in for the data)
 #   --cov-cells  list of the spectra of the covariance sims already computed
 #                (cells_all_sims.txt, e.g. from a previous --cov-maps run)
 #   --cov-maps   list of the directories of the covariance sims (maps): their
@@ -33,8 +35,15 @@ while [[ $# -gt 0 ]]; do
         *) echo "Unknown argument: $1"; exit 1 ;;
     esac
 done
-[[ -n "$MAPS" && -n "$OUT" ]] || { echo "--maps and --out are required"; exit 1; }
+[[ -n "$OUT" ]] || { echo "--out is required"; exit 1; }
 [[ -n "$COV_CELLS" || -n "$COV_MAPS" ]] || { echo "one of --cov-cells / --cov-maps is required"; exit 1; }
+if [[ -z "$MAPS" ]]; then
+    # covariance only: BBPower needs a data set for tracers and binning, the
+    # first sim of the list takes its place (its data vector is not used)
+    [[ -n "$COV_MAPS" ]] || { echo "--maps is required with --cov-cells"; exit 1; }
+    MAPS="$(head -1 "$COV_MAPS")"
+    echo "==> no --maps: covariance only, the first sim (${MAPS}) stands in for the data"
+fi
 
 # absolute paths: they end up in cells_all_sims.txt, read from other directories
 mkdir -p "$OUT"
